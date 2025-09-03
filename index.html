@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <script src="./main.js"></script>
+    <div class='flex flex-col items-center gap-10' id="container"></div>
+    <form class='border-2 border-black rounded-lg m-4 p-4  gap-10'>
+      <label class='text-lg'  for="title" > Title: <label/>
+      <input class='my-2 placeholder:italic border-2 border-black px-2 py-1 rounded-full' type="text" placeholder='Title' id="title" />
+      <br/>
+      <label for="author" > Author: <label/>
+      <input class='my-2 placeholder:italic border-2 border-black px-2 py-1 rounded-full' type="text" placeholder='Mawunyo' id="author" />
+      <br/>
+      <label  for="number" > Pages: <label/>
+      <input class='my-2 placeholder:italic border-2 border-black px-2 py-1 rounded-full' type="number" placeholder='1234' id="number" />
+      
+      <br/>
+      <label >Has been read</label> 
+            <br>
+      <input type='radio' id='yes' name='read' value='yes'/>
+      <label for='yes' >Yes</label>
+      <input type='radio' id='no' name='read' value='no'/>
+      <label for='no' >No</label>
+      <br/>
+      <button id='submit' class='border-2 border-black cursor-pointer my-2 px-2 rounded-full' type="button"> Submit </button>
+    </form>
+  </body>
+</html>
